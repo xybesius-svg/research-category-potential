@@ -1,0 +1,4 @@
+interface:
+  display_name: "品类与品线潜力研究"
+  short_description: "从品类和市场出发，比较产品、广告与用户选择，判断需求优先级和企业增长机会"
+  default_prompt: "用 $research-category-potential 研究美国市场的便携咖啡机，先和我确定要对比的品牌和平台。"
